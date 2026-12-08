@@ -10,7 +10,7 @@ Windows·Android에서 게임 할 일을 Todoist와 연결하는 앱의 공식 �
 - [Android APK](https://github.com/Luchael/CipherLink-Updates/releases/latest/download/CipherLink-Android.apk)
 - [버전별 파일 목록](https://github.com/Luchael/CipherLink-Updates/releases)
 
-0.11.13부터 PC 설치판의 자동 업데이트와 Android의 새 버전 확인·다운로드를 지원합니다.
+0.11.14부터 PC 설치판의 자동 업데이트와 Android의 새 버전 확인·다운로드를 지원합니다.
 Android는 시스템 설치 확인이 필요하며 기존 정식 앱을 삭제하지 않고 업데이트하세요.
 기존 설정·계정·데이터와 Android 패키지·서명을 유지합니다.
 
